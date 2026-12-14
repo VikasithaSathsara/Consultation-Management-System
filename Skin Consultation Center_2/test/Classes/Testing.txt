@@ -1,0 +1,25 @@
+//adding a doctor
+surName
+firstName
+3/3/200
+1234567890
+medicalLicenceNumber
+specialization
+//delete a doctor
+medicalLicenceNumber
+//adding a doctor
+surName
+firstName
+3/3/200
+1234567890
+medicalLicenceNumber
+specialization
+//delete non existing doctor
+deew
+//adding a doctor test case
+surName
+firstName
+3/3/200
+1234567890
+medicalLicenceNumber
+specialization
