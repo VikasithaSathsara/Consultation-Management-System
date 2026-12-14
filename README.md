@@ -20,13 +20,6 @@ The project focuses on the practical application of **Object-Oriented Programmin
 
 <p align="center">
   <img src="GUI_1.png" width="38%" />
-  <img src="GUI_2.png" width="48%" />
-</p>
-
-<p align="center">
-  <img src="GUI_3.png" width="38%" />
-  <img src="GUI_4.png" width="38%" />
-</p>
 
 ## Technologies Used
 
