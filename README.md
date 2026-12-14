@@ -18,8 +18,8 @@ The project focuses on the practical application of **Object-Oriented Programmin
 - Interactive graphical user interface and console-based management.
 - Input validation and exception handling.
 
-<p align="right">
-  <img src="ScreenShots/GUI_1.png" width="48%" />
+<p align="left">
+  <img src="ScreenShots/GUI_1.png" width="50%" />
 </p>
 
 ## Technologies Used
